@@ -1,5 +1,7 @@
 # Análise de partidas de CS2
 
+Feito em conjunto com [@AmonKooss](https://github.com/AmonKooss) e [@cris1358](https://github.com/cris1358)
+
 Projeto para importar demos do Counter-Strike 2 para um banco PostgreSQL e analisar eliminações, jogadores, armas e posições no mapa. Os scripts de análise consultam o banco e geram gráficos ou uma visualização 3D.
 
 ## Resultados
