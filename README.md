@@ -33,7 +33,7 @@ Projeto para importar demos do Counter-Strike 2 para um banco PostgreSQL e anali
 
 ## Requisitos
 
-- Python compatível com as dependências listadas em `requirements.txt`.
+- **Python 3.14** (versão necessária para este projeto).
 - PostgreSQL em execução e acessível localmente.
 - Arquivos de demo `.dem` para importar.
 - Para as análises 3D, suporte gráfico compatível com Open3D.
@@ -43,10 +43,12 @@ Projeto para importar demos do Counter-Strike 2 para um banco PostgreSQL e anali
 Instale as dependências em um ambiente virtual:
 
 ```bash
-python -m venv .venv
+python3.14 -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
 ```
+
+> **Aviso:** use Python 3.14 para criar o ambiente virtual e executar os scripts.
 
 ## Banco de dados
 
